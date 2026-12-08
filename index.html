@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>gsub Weihnachtsfeier · 10.12.2026 · Magic Mirror – Designvorschläge</title>
+<link rel="icon" href="assets/photohub-logo.webp">
+<style>
+:root {
+  --bg:#14181b; --bg2:#1b2125; --card:#1f262b; --line:rgba(216,180,106,.35);
+  --gold:#d8b46a; --text:#eef1f2; --muted:#a9b4b9; --slate:#3e5661; --mag:#bf134d;
+}
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { margin:0; background:radial-gradient(1200px 600px at 50% -10%, #243037 0%, var(--bg) 60%); color:var(--text);
+  font-family:"Montserrat","Helvetica Neue",Arial,sans-serif; line-height:1.55; -webkit-font-smoothing:antialiased; }
+a { color:inherit; }
+.wrap { max-width:1180px; margin:0 auto; padding:0 20px; }
+.top { display:flex; align-items:center; gap:14px; padding:26px 0 10px; }
+.top img { width:52px; height:52px; }
+.top .brand { font-size:15px; letter-spacing:.22em; text-transform:uppercase; color:var(--text); }
+.hero { text-align:center; padding:34px 0 26px; }
+.kicker { color:var(--gold); letter-spacing:.28em; text-transform:uppercase; font-size:12px; margin:0 0 14px; }
+h1 { font-weight:500; font-size:clamp(24px,4vw,42px); line-height:1.25; margin:0 auto 18px; max-width:900px; }
+.rule { width:120px; height:1px; background:var(--gold); margin:0 auto 22px; opacity:.8; }
+.intro { font-size:clamp(18px,2.4vw,24px); font-weight:400; margin:0 0 6px; }
+.intro-en { color:var(--muted); font-size:14px; margin:0 0 22px; font-style:italic; }
+.nav { display:flex; justify-content:center; gap:10px; flex-wrap:wrap; }
+.nav a { text-decoration:none; border:1px solid var(--line); border-radius:999px; padding:7px 18px; font-size:14px; color:var(--text); }
+.nav a:hover { border-color:var(--gold); color:var(--gold); }
+.cards { display:grid; gap:28px; padding:26px 0 50px; }
+.card { background:linear-gradient(180deg,var(--card),var(--bg2)); border:1px solid rgba(255,255,255,.06); border-radius:22px;
+  padding:28px clamp(18px,3vw,40px) 34px; box-shadow:0 20px 50px rgba(0,0,0,.35); }
+.card-head { text-align:center; margin-bottom:22px; }
+.badge { display:inline-block; color:var(--gold); border:1px solid var(--line); border-radius:999px; padding:5px 20px;
+  letter-spacing:.2em; text-transform:uppercase; font-size:14px; }
+.style { color:var(--muted); margin:12px auto 0; max-width:620px; font-size:15px; }
+.media { display:flex; justify-content:center; align-items:flex-start; gap:clamp(24px,6vw,90px); flex-wrap:wrap; }
+figure { margin:0; text-align:center; }
+figcaption { margin-top:14px; font-size:14px; letter-spacing:.12em; text-transform:uppercase; color:var(--text); }
+figcaption .en { display:block; color:var(--muted); font-size:11px; letter-spacing:.08em; text-transform:none; font-style:italic; }
+.mirror { width:min(300px,78vw); aspect-ratio:9/16; padding:12px; border-radius:34px;
+  background:linear-gradient(145deg,#3a3f43,#15181a 45%,#2b3034);
+  box-shadow:0 0 0 1px rgba(216,180,106,.45), 0 24px 60px rgba(0,0,0,.55), inset 0 0 0 1px rgba(255,255,255,.06); }
+.mirror video { display:block; width:100%; height:100%; object-fit:cover; border-radius:23px; background:#000; }
+.strip-wrap img { display:block; width:min(200px,52vw); height:auto; border-radius:6px; box-shadow:0 18px 40px rgba(0,0,0,.5); margin:0 auto; }
+.note { text-align:center; color:var(--muted); font-size:13px; margin:24px 0 18px; }
+.btn { display:block; width:max-content; margin:0 auto; text-decoration:none; background:var(--mag); color:#fff;
+  padding:14px 38px; border-radius:999px; font-size:16px; letter-spacing:.04em; box-shadow:0 0 0 2px rgba(216,180,106,.7), 0 10px 24px rgba(191,19,77,.35); transition:transform .15s ease; }
+.btn:hover { transform:translateY(-1px); }
+footer { border-top:1px solid rgba(255,255,255,.07); padding:30px 0 40px; text-align:center; color:var(--muted); font-size:14px; }
+footer .fl { display:flex; justify-content:center; align-items:center; gap:12px; margin-bottom:10px; }
+footer img { width:36px; height:36px; }
+footer .links { display:flex; justify-content:center; gap:8px 22px; flex-wrap:wrap; }
+footer a { text-decoration:none; }
+footer a:hover { color:var(--gold); }
+@media (max-width:640px) {
+  .strip-wrap img { width:min(170px,46vw); }
+  .mirror { width:min(280px,80vw); }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <img src="assets/photohub-logo.webp" alt="PhotoHub Berlin">
+    <span class="brand">PhotoHub Berlin</span>
+  </div>
+
+  <section class="hero">
+    <p class="kicker">Designvorschläge · Design proposals</p>
+    <h1>gsub Weihnachtsfeier · 10.12.2026 ·<br>Magic Mirror – Designvorschläge</h1>
+    <div class="rule"></div>
+    <p class="intro">So wird Ihr Magic Mirror aussehen</p>
+    <p class="intro-en">This is how your Magic Mirror will look</p>
+    <nav class="nav"><a href="#option-a">Option A</a><a href="#option-b">Option B</a><a href="#option-c">Option C</a></nav>
+  </section>
+
+  <section class="cards">
+    <article class="card" id="option-a">
+      <header class="card-head">
+        <span class="badge">Option A</span>
+        <p class="style">Cremefarben und Schieferblau mit goldenen Tannenzweigen, Lichterkette und Christbaumkugeln.</p>
+      </header>
+      <div class="media">
+        <figure class="mirror-wrap">
+          <div class="mirror">
+            <video autoplay muted loop playsinline preload="metadata" poster="assets/poster_A.webp" aria-label="Animierter Startbildschirm Option A">
+              <source src="assets/option_A_startbildschirm.mp4" type="video/mp4">
+            </video>
+          </div>
+          <figcaption>Startbildschirm <span class="en">Start screen</span></figcaption>
+        </figure>
+        <figure class="strip-wrap">
+          <img src="assets/fotostreifen_A.webp" alt="Fotostreifen Option A" loading="lazy" width="600" height="1800">
+          <figcaption>Fotostreifen <span class="en">Photo strip</span></figcaption>
+        </figure>
+      </div>
+      <p class="note">Die grauen Flächen sind Platzhalter für die Gästefotos.</p>
+      <a class="btn" href="mailto:photohubberlin@gmail.com?subject=gsub%20Weihnachtsfeier%20%E2%80%93%20Design%20Option%20A&body=Hallo%20PhotoHub%20Berlin%2C%0A%0Awir%20entscheiden%20uns%20f%C3%BCr%20Design%20Option%20A%20f%C3%BCr%20unsere%20Weihnachtsfeier%20am%2010.12.2026.%0A%0AViele%20Gr%C3%BC%C3%9Fe%0Agsub">Option A wählen</a>
+    </article>
+    <article class="card" id="option-b">
+      <header class="card-head">
+        <span class="badge">Option B</span>
+        <p class="style">Elegante Winternacht in tiefem Schieferblau mit fallendem Schnee und goldenen Sternen.</p>
+      </header>
+      <div class="media">
+        <figure class="mirror-wrap">
+          <div class="mirror">
+            <video autoplay muted loop playsinline preload="metadata" poster="assets/poster_B.webp" aria-label="Animierter Startbildschirm Option B">
+              <source src="assets/option_B_startbildschirm.mp4" type="video/mp4">
+            </video>
+          </div>
+          <figcaption>Startbildschirm <span class="en">Start screen</span></figcaption>
+        </figure>
+        <figure class="strip-wrap">
+          <img src="assets/fotostreifen_B.webp" alt="Fotostreifen Option B" loading="lazy" width="600" height="1800">
+          <figcaption>Fotostreifen <span class="en">Photo strip</span></figcaption>
+        </figure>
+      </div>
+      <p class="note">Die grauen Flächen sind Platzhalter für die Gästefotos.</p>
+      <a class="btn" href="mailto:photohubberlin@gmail.com?subject=gsub%20Weihnachtsfeier%20%E2%80%93%20Design%20Option%20B&body=Hallo%20PhotoHub%20Berlin%2C%0A%0Awir%20entscheiden%20uns%20f%C3%BCr%20Design%20Option%20B%20f%C3%BCr%20unsere%20Weihnachtsfeier%20am%2010.12.2026.%0A%0AViele%20Gr%C3%BC%C3%9Fe%0Agsub">Option B wählen</a>
+    </article>
+    <article class="card" id="option-c">
+      <header class="card-head">
+        <span class="badge">Option C</span>
+        <p class="style">Verspielt und warm in Magenta mit weißem Schneeflockenmuster, Zuckerstangen-Streifen und goldener Schleife.</p>
+      </header>
+      <div class="media">
+        <figure class="mirror-wrap">
+          <div class="mirror">
+            <video autoplay muted loop playsinline preload="metadata" poster="assets/poster_C.webp" aria-label="Animierter Startbildschirm Option C">
+              <source src="assets/option_C_startbildschirm.mp4" type="video/mp4">
+            </video>
+          </div>
+          <figcaption>Startbildschirm <span class="en">Start screen</span></figcaption>
+        </figure>
+        <figure class="strip-wrap">
+          <img src="assets/fotostreifen_C.webp" alt="Fotostreifen Option C" loading="lazy" width="600" height="1800">
+          <figcaption>Fotostreifen <span class="en">Photo strip</span></figcaption>
+        </figure>
+      </div>
+      <p class="note">Die grauen Flächen sind Platzhalter für die Gästefotos.</p>
+      <a class="btn" href="mailto:photohubberlin@gmail.com?subject=gsub%20Weihnachtsfeier%20%E2%80%93%20Design%20Option%20C&body=Hallo%20PhotoHub%20Berlin%2C%0A%0Awir%20entscheiden%20uns%20f%C3%BCr%20Design%20Option%20C%20f%C3%BCr%20unsere%20Weihnachtsfeier%20am%2010.12.2026.%0A%0AViele%20Gr%C3%BC%C3%9Fe%0Agsub">Option C wählen</a>
+    </article>
+  </section>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div class="fl"><img src="assets/photohub-logo.webp" alt=""><span>PhotoHub Berlin</span></div>
+    <div class="links">
+      <a href="https://photohub.berlin">photohub.berlin</a>
+      <a href="https://www.instagram.com/photohub_berlin/">@photohub_berlin</a>
+      <a href="tel:+4915125324919">+49 151 25324919</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
